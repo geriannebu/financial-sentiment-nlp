@@ -11,9 +11,9 @@ Financial PhraseBank (75% agreement): 3,448 unique sentences in the original run
 | Model | Macro-F1 | Accuracy | Errors |
 |---|---:|---:|---:|
 | TF-IDF + logistic regression | 0.810 | 85.5% | 75 |
-| DistilBERT | 0.885 | 90.9% | 47 |
+| DistilBERT | 0.886 | 91.1% | 46 |
 
-Relative error reduction: 37.3%. DistilBERT corrected 54 baseline errors but missed 26 observations the baseline classified correctly. Exploratory probes indicate remaining difficulties with financial loss expressions and numerical comparisons.
+Relative error reduction: 38.7%. DistilBERT corrected 54 baseline errors but missed 26 observations the baseline classified correctly. Exploratory probes indicate remaining difficulties with financial loss expressions and numerical comparisons.
 
 Supplementary baseline nested CV: 0.809 ± 0.016 (mean and fold SD). This uses the full corpus and is not an independent confirmation of holdout performance.
 
